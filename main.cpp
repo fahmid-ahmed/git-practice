@@ -9,9 +9,9 @@ int main() {
     // Student Information
     // ==========================
 
-    string name = "Your Name";
-    string id = "24-XXXXX-X";
-    string section = "A";
+    string name = "Fahmed Ahamed Bappy";
+    string id = "24-58176-2";
+    string section = "x";
 
     // ==========================
     // Personal Information
